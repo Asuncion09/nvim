@@ -69,4 +69,18 @@ return {
       },
     },
   },
+
+  -- 4. Resaltar y buscar TODO, FIXME, NOTE en los comentarios
+  {
+    "folke/todo-comments.nvim",
+    event = "BufReadPost",
+    dependencies = { "nvim-lua/plenary.nvim" },
+    opts = {},
+  },
+
+  {
+    "sphamba/smear-cursor.nvim",
+    event = "VeryLazy",
+    opts = {},
+  },
 }
